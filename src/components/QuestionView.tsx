@@ -451,11 +451,11 @@ function StageOrder({ q, locked, onAnswer }: { q: StrokeQ; locked: boolean; onAn
   const data = useCharData(q.char)
   const stages = useMemo(() => {
     if (!data) return []
-    const n = data.strokes.length
-    if (n <= 7) return Array.from({ length: n }, (_, i) => i + 1)
-    const k = 6
-    return [...new Set(Array.from({ length: k }, (_, i) => Math.round(((i + 1) * n) / k)))]
+    // one stage per stroke, however many strokes the character has
+    return Array.from({ length: data.strokes.length }, (_, i) => i + 1)
   }, [data])
+  // shrink tiles for long sequences so they still fit on a phone screen
+  const tile = stages.length > 12 ? 46 : stages.length > 8 ? 54 : 64
   const shuffled = useMemo(() => shuffle(stages), [stages])
   const [picked, setPicked] = useState<number[]>([])
   if (!data) return <div className="muted">{t('common.loading')}</div>
@@ -477,7 +477,7 @@ function StageOrder({ q, locked, onAnswer }: { q: StrokeQ; locked: boolean; onAn
           const pos = picked.indexOf(s)
           return (
             <button key={s} className={`stage-btn ${pos >= 0 ? 'picked' : ''} ${locked ? (stages[pos] === s ? 'right' : 'wrong') : ''}`} onClick={() => tap(s)}>
-              <StageSvg data={data} n={s} size={64} />
+              <StageSvg data={data} n={s} size={tile} />
               {pos >= 0 && <span className="stage-num">{pos + 1}</span>}
             </button>
           )
