@@ -1,0 +1,584 @@
+{
+  "id": "l5",
+  "num": 5,
+  "title": "你住哪儿",
+  "titlePy": "Nǐ zhù nǎr",
+  "titleEn": "Where do you live?",
+  "goals": [
+    "Ask and tell your address: 你住哪儿？",
+    "Room, telephone and mobile numbers: ……是多少？"
+  ],
+  "words": [
+    {
+      "hz": "留学生",
+      "py": "liúxuéshēng",
+      "en": "foreign student"
+    },
+    {
+      "hz": "宿舍",
+      "py": "sùshè",
+      "en": "hostel"
+    },
+    {
+      "hz": "号",
+      "py": "hào",
+      "en": "number"
+    },
+    {
+      "hz": "楼",
+      "py": "lóu",
+      "en": "building"
+    },
+    {
+      "hz": "房间",
+      "py": "fángjiān",
+      "en": "room"
+    },
+    {
+      "hz": "宾馆",
+      "py": "bīnguǎn",
+      "en": "hotel"
+    },
+    {
+      "hz": "电话",
+      "py": "diànhuà",
+      "en": "telephone"
+    },
+    {
+      "hz": "号码",
+      "py": "hàomǎ",
+      "en": "number"
+    },
+    {
+      "hz": "手机",
+      "py": "shǒujī",
+      "en": "mobile phone"
+    },
+    {
+      "hz": "住",
+      "py": "zhù",
+      "en": "to stay"
+    },
+    {
+      "hz": "忘",
+      "py": "wàng",
+      "en": "to forget"
+    },
+    {
+      "hz": "哪儿",
+      "py": "nǎr",
+      "en": "where"
+    },
+    {
+      "hz": "几",
+      "py": "jǐ",
+      "en": "how many (usually under 10)"
+    },
+    {
+      "hz": "多少",
+      "py": "duōshao",
+      "en": "how many, how much"
+    },
+    {
+      "hz": "零",
+      "py": "líng",
+      "en": "zero"
+    },
+    {
+      "hz": "对不起",
+      "py": "duìbuqǐ",
+      "en": "sorry"
+    },
+    {
+      "hz": "没关系",
+      "py": "méi guānxi",
+      "en": "never mind"
+    },
+    {
+      "hz": "了",
+      "py": "le",
+      "en": "(modal particle)"
+    },
+    {
+      "hz": "的",
+      "py": "de",
+      "en": "possessive / modifying particle"
+    },
+    {
+      "hz": "友谊宾馆",
+      "py": "Yǒuyì Bīnguǎn",
+      "en": "Friendship Hotel"
+    },
+    {
+      "hz": "北京大学",
+      "py": "Běijīng Dàxué",
+      "en": "Peking University"
+    },
+    {
+      "hz": "北京饭店",
+      "py": "Běijīng Fàndiàn",
+      "en": "Beijing Hotel"
+    }
+  ],
+  "supplementary": [],
+  "pinyinSentences": [],
+  "strokeChars": [
+    "儿",
+    "谁",
+    "间",
+    "习",
+    "我",
+    "语",
+    "了"
+  ],
+  "fillChar": [
+    {
+      "before": "哪",
+      "after": "",
+      "py": "ér",
+      "options": [
+        "儿",
+        "几"
+      ],
+      "answer": "儿"
+    },
+    {
+      "before": "他是",
+      "after": "",
+      "py": "shuí",
+      "options": [
+        "谁",
+        "难"
+      ],
+      "answer": "谁"
+    },
+    {
+      "before": "房",
+      "after": "",
+      "py": "jiān",
+      "options": [
+        "问",
+        "间"
+      ],
+      "answer": "间"
+    },
+    {
+      "before": "学",
+      "after": "",
+      "py": "xí",
+      "options": [
+        "刁",
+        "习"
+      ],
+      "answer": "习"
+    },
+    {
+      "before": "",
+      "after": "们",
+      "py": "wǒ",
+      "options": [
+        "找",
+        "我"
+      ],
+      "answer": "我"
+    },
+    {
+      "before": "英",
+      "after": "",
+      "py": "yǔ",
+      "options": [
+        "语",
+        "吾"
+      ],
+      "answer": "语"
+    },
+    {
+      "before": "忘",
+      "after": "",
+      "py": "le",
+      "options": [
+        "了",
+        "子"
+      ],
+      "answer": "了"
+    }
+  ],
+  "pinyinOrder": [
+    {
+      "py": "Duìbuqǐ, wǒ wàng le wǒ de shǒujī hàomǎ.",
+      "chars": "忘号码我对不起的我了手机",
+      "end": "。",
+      "answers": [
+        "对不起我忘了我的手机号码"
+      ]
+    },
+    {
+      "py": "Wǒmen dōu bú zhù xuésheng sùshè.",
+      "chars": "都学生我们不宿舍住",
+      "end": "。",
+      "answers": [
+        "我们都不住学生宿舍"
+      ]
+    },
+    {
+      "py": "Tāmen dōu shì Měiguó liúxuéshēng.",
+      "chars": "是他们留学生美国都",
+      "end": "。",
+      "answers": [
+        "他们都是美国留学生"
+      ]
+    },
+    {
+      "py": "Zhāng Huá shì nǎr rén?",
+      "chars": "是张华人哪儿",
+      "end": "？",
+      "answers": [
+        "张华是哪儿人"
+      ]
+    },
+    {
+      "py": "Qǐng wèn, nǐ de shǒujī hàomǎ shì duōshao?",
+      "chars": "手机的请问多少你是号码",
+      "end": "？",
+      "answers": [
+        "请问你的手机号码是多少"
+      ]
+    },
+    {
+      "py": "Nǐ de Zhōngguó tóngxué shì Běijīng rén ma?",
+      "chars": "是你北京吗中国人同学的",
+      "end": "？",
+      "answers": [
+        "你的中国同学是北京人吗"
+      ]
+    }
+  ],
+  "chooseWord": {
+    "bank": [
+      "贵姓",
+      "英语",
+      "高兴",
+      "姓",
+      "谁",
+      "哪国",
+      "什么",
+      "是"
+    ],
+    "items": [
+      {
+        "text": "他_张。",
+        "answer": "姓"
+      },
+      {
+        "text": "很_认识您。",
+        "answer": "高兴"
+      },
+      {
+        "text": "你叫_名字？",
+        "answer": "什么"
+      },
+      {
+        "text": "卡伦是_人？",
+        "answer": "哪国"
+      },
+      {
+        "text": "我们都学习_。",
+        "answer": "英语"
+      },
+      {
+        "text": "安德鲁_美国留学生。",
+        "answer": "是"
+      }
+    ]
+  },
+  "rearrange": [
+    {
+      "parts": [
+        "号",
+        "留学生",
+        "卡伦",
+        "八",
+        "宿舍",
+        "楼",
+        "住"
+      ],
+      "end": "。",
+      "answers": [
+        "卡伦住留学生宿舍八号楼"
+      ]
+    },
+    {
+      "parts": [
+        "号",
+        "是",
+        "我",
+        "房间",
+        "618",
+        "的"
+      ],
+      "end": "。",
+      "answers": [
+        "我的房间号是618"
+      ]
+    },
+    {
+      "parts": [
+        "住",
+        "他们",
+        "宾馆",
+        "都",
+        "友谊"
+      ],
+      "end": "。",
+      "answers": [
+        "他们都住友谊宾馆"
+      ]
+    },
+    {
+      "parts": [
+        "的",
+        "号码",
+        "马克",
+        "多少",
+        "是",
+        "电话"
+      ],
+      "end": "？",
+      "answers": [
+        "马克的电话号码是多少"
+      ]
+    },
+    {
+      "parts": [
+        "友谊",
+        "安德鲁",
+        "吗",
+        "住",
+        "宾馆",
+        "也"
+      ],
+      "end": "？",
+      "answers": [
+        "安德鲁也住友谊宾馆吗"
+      ]
+    },
+    {
+      "parts": [
+        "手机",
+        "的",
+        "我",
+        "了",
+        "惠美",
+        "号",
+        "忘"
+      ],
+      "end": "。",
+      "answers": [
+        "我忘了惠美的手机号"
+      ]
+    },
+    {
+      "parts": [
+        "是",
+        "惠美",
+        "留学生",
+        "中国",
+        "也"
+      ],
+      "end": "。",
+      "answers": [
+        "惠美也是中国留学生"
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "卡伦住留学生宿舍。"
+        }
+      ],
+      "answers": [
+        "卡伦住哪儿",
+        "她住哪儿"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你的手机号码是多少？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我的手机号码是……",
+        "我的手机号是……"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我们都住六号楼。"
+        }
+      ],
+      "answers": [
+        "你们住几号楼",
+        "你们都住几号楼"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "对不起，我忘了我的手机号码。"
+        }
+      ],
+      "answers": [
+        "你的手机号码是多少",
+        "你的手机号是多少"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我的电话号码是89141119。"
+        }
+      ],
+      "answers": [
+        "你的电话号码是多少"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "他们是惠美的爸爸妈妈。"
+        }
+      ],
+      "answers": [
+        "他们是谁"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我住五号楼，她住八号楼。"
+        }
+      ],
+      "answers": [
+        "你们住几号楼"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "马克的房间号是多少？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "马克的房间号是……",
+        "他的房间号是……"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "张华是上海人。"
+        }
+      ],
+      "answers": [
+        "张华是哪儿人",
+        "张华是哪里人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "对不起，我不认识安德鲁。"
+        }
+      ],
+      "answers": [
+        "你认识安德鲁吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我住留学生宿舍二号楼。"
+        }
+      ],
+      "answers": [
+        "你住哪儿",
+        "你住留学生宿舍几号楼",
+        "你住几号楼"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "他是卡伦的英语老师。"
+        }
+      ],
+      "answers": [
+        "他是谁"
+      ]
+    }
+  ]
+}

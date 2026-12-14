@@ -1,0 +1,545 @@
+{
+  "id": "l6",
+  "num": 6,
+  "title": "你家有几口人",
+  "titlePy": "Nǐ jiā yǒu jǐ kǒu rén",
+  "titleEn": "How many people are in your family?",
+  "goals": [
+    "Talk about family: 你家有几口人？",
+    "Jobs: 你做什么工作？",
+    "Where someone works: 在……工作"
+  ],
+  "rebuilt": true,
+  "words": [
+    {
+      "hz": "家",
+      "py": "jiā",
+      "en": "family"
+    },
+    {
+      "hz": "工作",
+      "py": "gōngzuò",
+      "en": "work, job"
+    },
+    {
+      "hz": "大夫",
+      "py": "dàifu",
+      "en": "doctor"
+    },
+    {
+      "hz": "姐姐",
+      "py": "jiějie",
+      "en": "elder sister"
+    },
+    {
+      "hz": "哥哥",
+      "py": "gēge",
+      "en": "elder brother"
+    },
+    {
+      "hz": "弟弟",
+      "py": "dìdi",
+      "en": "younger brother"
+    },
+    {
+      "hz": "妹妹",
+      "py": "mèimei",
+      "en": "younger sister"
+    },
+    {
+      "hz": "学生",
+      "py": "xuésheng",
+      "en": "student"
+    },
+    {
+      "hz": "医院",
+      "py": "yīyuàn",
+      "en": "hospital"
+    },
+    {
+      "hz": "护士",
+      "py": "hùshi",
+      "en": "nurse"
+    },
+    {
+      "hz": "工人",
+      "py": "gōngrén",
+      "en": "worker"
+    },
+    {
+      "hz": "职员",
+      "py": "zhíyuán",
+      "en": "staff (office)"
+    },
+    {
+      "hz": "警察",
+      "py": "jǐngchá",
+      "en": "police"
+    },
+    {
+      "hz": "空姐",
+      "py": "kōngjiě",
+      "en": "airline stewardess"
+    },
+    {
+      "hz": "学校",
+      "py": "xuéxiào",
+      "en": "school"
+    },
+    {
+      "hz": "大学",
+      "py": "dàxué",
+      "en": "university"
+    },
+    {
+      "hz": "有",
+      "py": "yǒu",
+      "en": "have"
+    },
+    {
+      "hz": "做",
+      "py": "zuò",
+      "en": "to do"
+    },
+    {
+      "hz": "没",
+      "py": "méi",
+      "en": "no"
+    },
+    {
+      "hz": "在",
+      "py": "zài",
+      "en": "at, in, on"
+    },
+    {
+      "hz": "和",
+      "py": "hé",
+      "en": "and"
+    },
+    {
+      "hz": "两",
+      "py": "liǎng",
+      "en": "two"
+    },
+    {
+      "hz": "口",
+      "py": "kǒu",
+      "en": "classifier"
+    },
+    {
+      "hz": "个",
+      "py": "gè",
+      "en": "classifier"
+    },
+    {
+      "hz": "只",
+      "py": "zhǐ",
+      "en": "only"
+    }
+  ],
+  "supplementary": [],
+  "pinyinSentences": [],
+  "strokeChars": [
+    "家",
+    "作",
+    "姐",
+    "哥",
+    "弟",
+    "妹",
+    "医",
+    "院"
+  ],
+  "fillChar": [],
+  "pinyinOrder": [
+    {
+      "py": "Wǒ bàba māma dōu shì dàifu.",
+      "chars": "都我妈妈是大夫爸爸",
+      "end": "。",
+      "answers": [
+        "我爸爸妈妈都是大夫"
+      ]
+    },
+    {
+      "py": "Huìměi yǒu méiyǒu mèimei?",
+      "chars": "妹妹有没有惠美",
+      "end": "？",
+      "answers": [
+        "惠美有没有妹妹"
+      ]
+    },
+    {
+      "py": "Wǒ méiyǒu gēge hé jiějie.",
+      "chars": "和哥哥我没有姐姐",
+      "end": "。",
+      "answers": [
+        "我没有哥哥和姐姐"
+      ]
+    },
+    {
+      "py": "Zhāng Huá jiā zài nǎr?",
+      "chars": "在家哪儿张华",
+      "end": "？",
+      "answers": [
+        "张华家在哪儿"
+      ]
+    },
+    {
+      "py": "Tāmen yě dōu zài Běijīng xuéxí.",
+      "chars": "在都学习他们也北京",
+      "end": "。",
+      "answers": [
+        "他们也都在北京学习"
+      ]
+    },
+    {
+      "py": "Kǎlún de bàba zài xuéxiào gōngzuò, tā shì lǎoshī.",
+      "chars": "工作他卡伦学校的是爸爸老师在",
+      "end": "。",
+      "answers": [
+        "卡伦的爸爸在学校工作他是老师"
+      ]
+    },
+    {
+      "py": "Mǎkè jiā zhǐ yǒu sān kǒu rén.",
+      "chars": "口家三马克有人只",
+      "end": "。",
+      "answers": [
+        "马克家只有三口人"
+      ]
+    },
+    {
+      "py": "Kǎlún hé mèimei zài Běijīng xuéxí Hànyǔ.",
+      "chars": "学习妹妹在汉语卡伦北京和",
+      "end": "。",
+      "answers": [
+        "卡伦和妹妹在北京学习汉语"
+      ]
+    }
+  ],
+  "chooseWord": {
+    "bank": [
+      "医院",
+      "几",
+      "哪儿",
+      "多少",
+      "什么",
+      "同学"
+    ],
+    "items": [
+      {
+        "text": "我姐姐是护士，她在_工作。",
+        "answer": "医院"
+      },
+      {
+        "text": "你家有_口人？",
+        "answer": "几"
+      },
+      {
+        "text": "你爸爸在_工作？",
+        "answer": "哪儿"
+      },
+      {
+        "text": "你的手机号码是_？",
+        "answer": "多少"
+      },
+      {
+        "text": "你妈妈做_工作？",
+        "answer": "什么"
+      },
+      {
+        "text": "卡伦是我的_，我们都学习汉语。",
+        "answer": "同学"
+      }
+    ]
+  },
+  "rearrange": [
+    {
+      "parts": [
+        "工作",
+        "你",
+        "哪儿",
+        "爸爸",
+        "在"
+      ],
+      "end": "？",
+      "answers": [
+        "你爸爸在哪儿工作"
+      ]
+    },
+    {
+      "parts": [
+        "不",
+        "妈妈",
+        "的",
+        "工作",
+        "安德鲁"
+      ],
+      "end": "。",
+      "answers": [
+        "安德鲁的妈妈不工作"
+      ]
+    },
+    {
+      "parts": [
+        "学生",
+        "和",
+        "都",
+        "我",
+        "是",
+        "弟弟"
+      ],
+      "end": "。",
+      "answers": [
+        "我和弟弟都是学生",
+        "弟弟和我都是学生"
+      ]
+    },
+    {
+      "parts": [
+        "在",
+        "姐姐",
+        "工作",
+        "张华",
+        "上海",
+        "的"
+      ],
+      "end": "。",
+      "answers": [
+        "张华的姐姐在上海工作"
+      ]
+    },
+    {
+      "parts": [
+        "口",
+        "有",
+        "家",
+        "人",
+        "惠美",
+        "四"
+      ],
+      "end": "。",
+      "answers": [
+        "惠美家有四口人"
+      ]
+    },
+    {
+      "parts": [
+        "一",
+        "弟弟",
+        "只",
+        "个",
+        "马克",
+        "有"
+      ],
+      "end": "。",
+      "answers": [
+        "马克只有一个弟弟"
+      ]
+    },
+    {
+      "parts": [
+        "妹妹",
+        "卡伦",
+        "她",
+        "的",
+        "是",
+        "不"
+      ],
+      "end": "。",
+      "answers": [
+        "她不是卡伦的妹妹"
+      ]
+    },
+    {
+      "parts": [
+        "英语",
+        "的",
+        "在",
+        "哥哥",
+        "学习",
+        "美国",
+        "张华"
+      ],
+      "end": "。",
+      "answers": [
+        "张华的哥哥在美国学习英语"
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你家有几口人？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我家有……口人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "对，她是卡伦的妹妹。"
+        }
+      ],
+      "answers": [
+        "她是卡伦的妹妹吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你爸爸做什么工作？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我爸爸是……",
+        "他是……"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我是护士，我在医院工作。"
+        }
+      ],
+      "answers": [
+        "你做什么工作",
+        "你工作吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我没有哥哥，我只有一个姐姐。"
+        }
+      ],
+      "answers": [
+        "你有哥哥吗",
+        "你有几个哥哥",
+        "你有没有哥哥"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我爸爸妈妈都工作。"
+        }
+      ],
+      "answers": [
+        "你爸爸妈妈工作吗",
+        "你爸爸妈妈都工作吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你有弟弟吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我有……个弟弟",
+        "我没有弟弟",
+        "有，我有……个弟弟",
+        "没有，我没有弟弟"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "张老师家有五口人。"
+        }
+      ],
+      "answers": [
+        "张老师家有几口人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "马克有两个妹妹。"
+        }
+      ],
+      "answers": [
+        "马克有几个妹妹"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "卡伦的妈妈是大夫。"
+        }
+      ],
+      "answers": [
+        "卡伦的妈妈做什么工作",
+        "卡伦的妈妈是做什么的"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我在北京大学学习。"
+        }
+      ],
+      "answers": [
+        "你在哪儿学习"
+      ]
+    }
+  ]
+}

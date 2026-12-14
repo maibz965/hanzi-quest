@@ -1,0 +1,339 @@
+{
+  "id": "l2",
+  "num": 2,
+  "title": "你好吗",
+  "titlePy": "Nǐ hǎo ma",
+  "titleEn": "How are you?",
+  "goals": [
+    "Ask how someone is: 你好吗？",
+    "Answer: 我很好",
+    "Say thank you: 谢谢 / 不客气"
+  ],
+  "words": [
+    {
+      "hz": "爸爸",
+      "py": "bàba",
+      "en": "father"
+    },
+    {
+      "hz": "妈妈",
+      "py": "māma",
+      "en": "mother"
+    },
+    {
+      "hz": "他",
+      "py": "tā",
+      "en": "he, him"
+    },
+    {
+      "hz": "他们",
+      "py": "tāmen",
+      "en": "they, them"
+    },
+    {
+      "hz": "很",
+      "py": "hěn",
+      "en": "very"
+    },
+    {
+      "hz": "也",
+      "py": "yě",
+      "en": "also"
+    },
+    {
+      "hz": "都",
+      "py": "dōu",
+      "en": "all"
+    },
+    {
+      "hz": "不",
+      "py": "bù",
+      "en": "no, not"
+    },
+    {
+      "hz": "吗",
+      "py": "ma",
+      "en": "(modal particle)"
+    },
+    {
+      "hz": "谢谢",
+      "py": "xièxie",
+      "en": "thank you"
+    },
+    {
+      "hz": "不客气",
+      "py": "bú kèqi",
+      "en": "you're welcome"
+    }
+  ],
+  "supplementary": [
+    {
+      "hz": "忙",
+      "py": "máng",
+      "en": "busy"
+    },
+    {
+      "hz": "累",
+      "py": "lèi",
+      "en": "tired"
+    },
+    {
+      "hz": "饿",
+      "py": "è",
+      "en": "hungry"
+    },
+    {
+      "hz": "困",
+      "py": "kùn",
+      "en": "sleepy"
+    },
+    {
+      "hz": "去",
+      "py": "qù",
+      "en": "to go"
+    },
+    {
+      "hz": "来",
+      "py": "lái",
+      "en": "to come"
+    },
+    {
+      "hz": "吃",
+      "py": "chī",
+      "en": "to eat"
+    },
+    {
+      "hz": "喝",
+      "py": "hē",
+      "en": "to drink"
+    },
+    {
+      "hz": "要",
+      "py": "yào",
+      "en": "to want"
+    }
+  ],
+  "pinyinSentences": [
+    {
+      "hz": "你们好吗？",
+      "py": "Nǐmen hǎo ma?"
+    },
+    {
+      "hz": "我爸爸妈妈也都很好。",
+      "py": "Wǒ bàba māma yě dōu hěn hǎo."
+    },
+    {
+      "hz": "谢谢王老师！",
+      "py": "Xièxie Wáng lǎoshī!"
+    }
+  ],
+  "strokeChars": [
+    "吗",
+    "也",
+    "不",
+    "很",
+    "爸",
+    "都"
+  ],
+  "fillChar": [],
+  "pinyinOrder": [],
+  "chooseWord": null,
+  "rearrange": [
+    {
+      "parts": [
+        "都",
+        "他们",
+        "好",
+        "很",
+        "也"
+      ],
+      "end": "。",
+      "answers": [
+        "他们也都很好"
+      ]
+    },
+    {
+      "parts": [
+        "爸爸",
+        "妈妈",
+        "好",
+        "吗",
+        "你"
+      ],
+      "end": "？",
+      "answers": [
+        "你爸爸妈妈好吗"
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我很好。"
+        }
+      ],
+      "answers": [
+        "你好吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你爸爸好吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        },
+        {
+          "sp": "A",
+          "text": "你妈妈好吗？"
+        },
+        {
+          "sp": "B",
+          "text": "{我妈妈也很好}。"
+        }
+      ],
+      "answers": [
+        "我爸爸很好",
+        "他很好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你爸爸好吗？"
+        },
+        {
+          "sp": "B",
+          "text": "{我爸爸很好}。"
+        },
+        {
+          "sp": "A",
+          "text": "你妈妈好吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我妈妈也很好",
+        "她也很好",
+        "我妈妈很好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_！"
+        },
+        {
+          "sp": "B",
+          "text": "不客气！"
+        }
+      ],
+      "answers": [
+        "谢谢",
+        "谢谢你",
+        "谢谢您"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "安德鲁好吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "安德鲁很好",
+        "他很好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "谢谢你！"
+        },
+        {
+          "sp": "B",
+          "text": "_！"
+        }
+      ],
+      "answers": [
+        "不客气"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我爸爸妈妈都很好，谢谢。"
+        }
+      ],
+      "answers": [
+        "你爸爸妈妈好吗",
+        "你爸爸妈妈都好吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "安德鲁、卡伦，你们好吗？"
+        },
+        {
+          "sp": "B & C",
+          "text": "_。老师，您好吗？"
+        },
+        {
+          "sp": "A",
+          "text": "{我也很好}。"
+        }
+      ],
+      "answers": [
+        "我们都很好",
+        "我们很好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "安德鲁、卡伦，你们好吗？"
+        },
+        {
+          "sp": "B & C",
+          "text": "{我们都很好}。老师，您好吗？"
+        },
+        {
+          "sp": "A",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我也很好",
+        "我很好"
+      ]
+    }
+  ]
+}

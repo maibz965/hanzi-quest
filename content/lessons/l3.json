@@ -1,0 +1,574 @@
+{
+  "id": "l3",
+  "num": 3,
+  "title": "你叫什么名字",
+  "titlePy": "Nǐ jiào shénme míngzi",
+  "titleEn": "What's your name?",
+  "goals": [
+    "Ask and tell names: 你叫什么名字？",
+    "Ask surname politely: 您贵姓？",
+    "Nice to meet you: 很高兴认识你"
+  ],
+  "words": [
+    {
+      "hz": "名字",
+      "py": "míngzi",
+      "en": "name"
+    },
+    {
+      "hz": "叫",
+      "py": "jiào",
+      "en": "to call"
+    },
+    {
+      "hz": "认识",
+      "py": "rènshi",
+      "en": "to know"
+    },
+    {
+      "hz": "姓",
+      "py": "xìng",
+      "en": "to be surnamed"
+    },
+    {
+      "hz": "贵姓",
+      "py": "guìxìng",
+      "en": "(honorable) surname"
+    },
+    {
+      "hz": "我",
+      "py": "wǒ",
+      "en": "I, me"
+    },
+    {
+      "hz": "她",
+      "py": "tā",
+      "en": "she, her"
+    },
+    {
+      "hz": "什么",
+      "py": "shénme",
+      "en": "what"
+    },
+    {
+      "hz": "高兴",
+      "py": "gāoxìng",
+      "en": "happy"
+    },
+    {
+      "hz": "呢",
+      "py": "ne",
+      "en": "(modal particle)"
+    },
+    {
+      "hz": "惠美",
+      "py": "Huìměi",
+      "en": "Huimei"
+    },
+    {
+      "hz": "丹尼斯",
+      "py": "Dānnísī",
+      "en": "Denis"
+    },
+    {
+      "hz": "格林",
+      "py": "Gélín",
+      "en": "Green"
+    },
+    {
+      "hz": "乔斯",
+      "py": "Qiáosī",
+      "en": "Jones"
+    }
+  ],
+  "supplementary": [
+    {
+      "hz": "回",
+      "py": "huí",
+      "en": "to return; to go back"
+    },
+    {
+      "hz": "来",
+      "py": "lái",
+      "en": "to come"
+    },
+    {
+      "hz": "博特拉大学",
+      "py": "Bótèlā Dàxué",
+      "en": "Universiti Putra Malaysia (UPM)"
+    },
+    {
+      "hz": "沙登",
+      "py": "Shādēng",
+      "en": "Serdang"
+    },
+    {
+      "hz": "图书馆",
+      "py": "túshūguǎn",
+      "en": "library"
+    },
+    {
+      "hz": "食堂",
+      "py": "shítáng",
+      "en": "canteen; cafeteria"
+    },
+    {
+      "hz": "家",
+      "py": "jiā",
+      "en": "home; family"
+    },
+    {
+      "hz": "宿舍",
+      "py": "sùshè",
+      "en": "hostel; dormitory"
+    },
+    {
+      "hz": "上课",
+      "py": "shàng kè",
+      "en": "to attend class"
+    },
+    {
+      "hz": "吃饭",
+      "py": "chī fàn",
+      "en": "to eat (a meal)"
+    },
+    {
+      "hz": "哪里",
+      "py": "nǎli",
+      "en": "where"
+    },
+    {
+      "hz": "马来西亚",
+      "py": "Mǎláixīyà",
+      "en": "Malaysia"
+    },
+    {
+      "hz": "玻璃市",
+      "py": "Bōlíshì",
+      "en": "Perlis"
+    },
+    {
+      "hz": "吉打",
+      "py": "Jídǎ",
+      "en": "Kedah"
+    },
+    {
+      "hz": "槟城",
+      "py": "Bīnchéng",
+      "en": "Penang"
+    },
+    {
+      "hz": "霹雳",
+      "py": "Pīlì",
+      "en": "Perak"
+    },
+    {
+      "hz": "雪兰莪",
+      "py": "Xuělán'é",
+      "en": "Selangor"
+    },
+    {
+      "hz": "吉隆坡",
+      "py": "Jílóngpō",
+      "en": "Kuala Lumpur"
+    },
+    {
+      "hz": "森美兰",
+      "py": "Sēnměilán",
+      "en": "Negeri Sembilan"
+    },
+    {
+      "hz": "马六甲",
+      "py": "Mǎliùjiǎ",
+      "en": "Melaka"
+    },
+    {
+      "hz": "彭亨",
+      "py": "Pénghēng",
+      "en": "Pahang"
+    },
+    {
+      "hz": "柔佛",
+      "py": "Róufó",
+      "en": "Johor"
+    },
+    {
+      "hz": "登嘉楼",
+      "py": "Dēngjiālóu",
+      "en": "Terengganu"
+    },
+    {
+      "hz": "吉兰丹",
+      "py": "Jílándān",
+      "en": "Kelantan"
+    },
+    {
+      "hz": "沙巴",
+      "py": "Shābā",
+      "en": "Sabah"
+    },
+    {
+      "hz": "砂拉越",
+      "py": "Shālāyuè",
+      "en": "Sarawak"
+    },
+    {
+      "hz": "布特拉再也",
+      "py": "Bùtèlā zàiyě",
+      "en": "Putrajaya"
+    },
+    {
+      "hz": "纳闽",
+      "py": "Nàmǐn",
+      "en": "Labuan"
+    }
+  ],
+  "pinyinSentences": [
+    {
+      "hz": "你叫什么名字？",
+      "py": "Nǐ jiào shénme míngzi?"
+    },
+    {
+      "hz": "我也很高兴认识你。",
+      "py": "Wǒ yě hěn gāoxìng rènshi nǐ."
+    },
+    {
+      "hz": "我爸爸姓王，我妈妈姓林。",
+      "py": "Wǒ bàba xìng Wáng, wǒ māma xìng Lín."
+    }
+  ],
+  "strokeChars": [
+    "么",
+    "字",
+    "兴",
+    "姓",
+    "我"
+  ],
+  "fillChar": [
+    {
+      "before": "",
+      "after": "好",
+      "py": "nǐ",
+      "options": [
+        "你",
+        "尔"
+      ],
+      "answer": "你"
+    },
+    {
+      "before": "明",
+      "after": "",
+      "py": "tiān",
+      "options": [
+        "夫",
+        "天"
+      ],
+      "answer": "天"
+    },
+    {
+      "before": "好",
+      "after": "",
+      "py": "ma",
+      "options": [
+        "妈",
+        "吗"
+      ],
+      "answer": "吗"
+    },
+    {
+      "before": "再",
+      "after": "",
+      "py": "jiàn",
+      "options": [
+        "贝",
+        "见"
+      ],
+      "answer": "见"
+    },
+    {
+      "before": "名",
+      "after": "",
+      "py": "zi",
+      "options": [
+        "字",
+        "学"
+      ],
+      "answer": "字"
+    }
+  ],
+  "pinyinOrder": [
+    {
+      "py": "Nǐ bàba jiào shénme míngzi?",
+      "chars": "叫爸爸名字你什么",
+      "end": "？",
+      "answers": [
+        "你爸爸叫什么名字"
+      ]
+    },
+    {
+      "py": "Wǒmen lǎoshī xìng Wáng, nǐmen lǎoshī ne?",
+      "chars": "你们呢老师王我们姓老师",
+      "end": "？",
+      "answers": [
+        "我们老师姓王你们老师呢"
+      ]
+    },
+    {
+      "py": "Wǒ yě hěn gāoxìng rènshi nǐmen.",
+      "chars": "很我认识高兴你们也",
+      "end": "。",
+      "answers": [
+        "我也很高兴认识你们"
+      ]
+    },
+    {
+      "py": "Nǐmen yě rènshi Mǎkè ma?",
+      "chars": "认识你们吗也马克",
+      "end": "？",
+      "answers": [
+        "你们也认识马克吗"
+      ]
+    }
+  ],
+  "rearrange": [
+    {
+      "parts": [
+        "张华",
+        "我",
+        "叫",
+        "张",
+        "姓",
+        "，"
+      ],
+      "end": "。",
+      "answers": [
+        "我姓张叫张华"
+      ]
+    },
+    {
+      "parts": [
+        "都",
+        "很",
+        "认识",
+        "你",
+        "我们",
+        "高兴"
+      ],
+      "end": "。",
+      "answers": [
+        "我们都很高兴认识你"
+      ]
+    },
+    {
+      "parts": [
+        "不",
+        "我们",
+        "王",
+        "姓",
+        "老师"
+      ],
+      "end": "。",
+      "answers": [
+        "我们老师不姓王"
+      ]
+    }
+  ],
+  "chooseWord": null,
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "您好！_？"
+        },
+        {
+          "sp": "B",
+          "text": "您好！我姓王。"
+        }
+      ],
+      "answers": [
+        "您贵姓",
+        "你姓什么"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "我叫马克。_？"
+        },
+        {
+          "sp": "B",
+          "text": "我叫卡伦。"
+        }
+      ],
+      "answers": [
+        "你叫什么名字",
+        "你呢"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你好吗？"
+        },
+        {
+          "sp": "B",
+          "text": "我很好，_？"
+        },
+        {
+          "sp": "A",
+          "text": "我也很好。"
+        }
+      ],
+      "answers": [
+        "你呢",
+        "你好吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "很高兴认识你。"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我也很高兴认识你"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "老师，_？"
+        },
+        {
+          "sp": "B",
+          "text": "我姓王。"
+        },
+        {
+          "sp": "A",
+          "text": "王老师，您好！"
+        },
+        {
+          "sp": "B",
+          "text": "{你好}！"
+        }
+      ],
+      "answers": [
+        "您贵姓"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "老师，{您贵姓}？"
+        },
+        {
+          "sp": "B",
+          "text": "我姓王。"
+        },
+        {
+          "sp": "A",
+          "text": "王老师，您好！"
+        },
+        {
+          "sp": "B",
+          "text": "_！"
+        }
+      ],
+      "answers": [
+        "你好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我不姓王，我姓张。"
+        }
+      ],
+      "answers": [
+        "你姓王吗",
+        "您姓王吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "她叫惠美。"
+        }
+      ],
+      "answers": [
+        "她叫什么名字"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_。"
+        },
+        {
+          "sp": "B",
+          "text": "我们也很高兴认识你。"
+        }
+      ],
+      "answers": [
+        "很高兴认识你们",
+        "我很高兴认识你们"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我们老师姓王。"
+        }
+      ],
+      "answers": [
+        "你们老师姓什么"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你认识安德鲁吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "认识，我认识安德鲁",
+        "我认识安德鲁",
+        "认识",
+        "不认识，我不认识安德鲁",
+        "我不认识安德鲁",
+        "不认识"
+      ]
+    }
+  ]
+}

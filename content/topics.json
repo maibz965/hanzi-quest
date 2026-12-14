@@ -1,0 +1,496 @@
+[
+  {
+    "id": "country",
+    "title": "国家",
+    "titleEn": "Countries",
+    "words": [
+      {
+        "hz": "中国",
+        "py": "Zhōngguó",
+        "en": "China"
+      },
+      {
+        "hz": "美国",
+        "py": "Měiguó",
+        "en": "United States"
+      },
+      {
+        "hz": "英国",
+        "py": "Yīngguó",
+        "en": "United Kingdom"
+      },
+      {
+        "hz": "马来西亚",
+        "py": "Mǎláixīyà",
+        "en": "Malaysia"
+      },
+      {
+        "hz": "新加坡",
+        "py": "Xīnjiāpō",
+        "en": "Singapore"
+      },
+      {
+        "hz": "印尼",
+        "py": "Yìnní",
+        "en": "Indonesia"
+      },
+      {
+        "hz": "汶莱",
+        "py": "Wènlái",
+        "en": "Brunei"
+      },
+      {
+        "hz": "泰国",
+        "py": "Tàiguó",
+        "en": "Thailand"
+      },
+      {
+        "hz": "日本",
+        "py": "Rìběn",
+        "en": "Japan"
+      },
+      {
+        "hz": "韩国",
+        "py": "Hánguó",
+        "en": "Korea"
+      }
+    ]
+  },
+  {
+    "id": "language",
+    "title": "语言",
+    "titleEn": "Languages",
+    "words": [
+      {
+        "hz": "汉语",
+        "py": "Hànyǔ",
+        "en": "Chinese language"
+      },
+      {
+        "hz": "英语",
+        "py": "Yīngyǔ",
+        "en": "English"
+      },
+      {
+        "hz": "马来语",
+        "py": "Mǎláiyǔ",
+        "en": "Malay language"
+      },
+      {
+        "hz": "印尼语",
+        "py": "Yìnníyǔ",
+        "en": "Indonesian language"
+      },
+      {
+        "hz": "泰语",
+        "py": "Tàiyǔ",
+        "en": "Thai language"
+      },
+      {
+        "hz": "日语",
+        "py": "Rìyǔ",
+        "en": "Japanese language"
+      },
+      {
+        "hz": "韩语",
+        "py": "Hányǔ",
+        "en": "Korean language"
+      },
+      {
+        "hz": "阿拉伯语",
+        "py": "Ālābóyǔ",
+        "en": "Arabic language"
+      },
+      {
+        "hz": "法语",
+        "py": "Fǎyǔ",
+        "en": "French language"
+      },
+      {
+        "hz": "德语",
+        "py": "Déyǔ",
+        "en": "German language"
+      },
+      {
+        "hz": "会",
+        "py": "huì",
+        "en": "can; to know how to"
+      },
+      {
+        "hz": "说",
+        "py": "shuō",
+        "en": "to speak; to say"
+      }
+    ]
+  },
+  {
+    "id": "number",
+    "title": "数字",
+    "titleEn": "Numbers & dates",
+    "words": [
+      {
+        "hz": "百",
+        "py": "bǎi",
+        "en": "hundred"
+      },
+      {
+        "hz": "年",
+        "py": "nián",
+        "en": "year"
+      },
+      {
+        "hz": "月",
+        "py": "yuè",
+        "en": "month"
+      },
+      {
+        "hz": "号",
+        "py": "hào",
+        "en": "day of the month; number"
+      },
+      {
+        "hz": "岁",
+        "py": "suì",
+        "en": "years old"
+      },
+      {
+        "hz": "生日",
+        "py": "shēngrì",
+        "en": "birthday"
+      },
+      {
+        "hz": "出生",
+        "py": "chūshēng",
+        "en": "to be born"
+      },
+      {
+        "hz": "多大",
+        "py": "duō dà",
+        "en": "how old"
+      },
+      {
+        "hz": "几岁",
+        "py": "jǐ suì",
+        "en": "how old (for children)"
+      },
+      {
+        "hz": "哪一年",
+        "py": "nǎ yì nián",
+        "en": "which year"
+      },
+      {
+        "hz": "几月几号",
+        "py": "jǐ yuè jǐ hào",
+        "en": "what date"
+      }
+    ]
+  },
+  {
+    "id": "activity",
+    "title": "活动",
+    "titleEn": "Activities & hobbies",
+    "words": [
+      {
+        "hz": "看电影",
+        "py": "kàn diànyǐng",
+        "en": "to watch a movie"
+      },
+      {
+        "hz": "阅读",
+        "py": "yuèdú",
+        "en": "to read"
+      },
+      {
+        "hz": "听音乐",
+        "py": "tīng yīnyuè",
+        "en": "to listen to music"
+      },
+      {
+        "hz": "玩手机游戏",
+        "py": "wán shǒujī yóuxì",
+        "en": "to play mobile games"
+      },
+      {
+        "hz": "画画",
+        "py": "huà huà",
+        "en": "to draw; to paint"
+      },
+      {
+        "hz": "跑步",
+        "py": "pǎobù",
+        "en": "to jog; to run"
+      },
+      {
+        "hz": "看电视剧",
+        "py": "kàn diànshìjù",
+        "en": "to watch TV dramas"
+      },
+      {
+        "hz": "打游戏",
+        "py": "dǎ yóuxì",
+        "en": "to play video games"
+      },
+      {
+        "hz": "打羽毛球",
+        "py": "dǎ yǔmáoqiú",
+        "en": "to play badminton"
+      },
+      {
+        "hz": "游泳",
+        "py": "yóuyǒng",
+        "en": "to swim"
+      },
+      {
+        "hz": "运动",
+        "py": "yùndòng",
+        "en": "sports; to exercise"
+      },
+      {
+        "hz": "爱好",
+        "py": "àihào",
+        "en": "hobby"
+      },
+      {
+        "hz": "喜欢",
+        "py": "xǐhuan",
+        "en": "to like"
+      }
+    ]
+  },
+  {
+    "id": "people",
+    "title": "人",
+    "titleEn": "People & family",
+    "words": [
+      {
+        "hz": "同学",
+        "py": "tóngxué",
+        "en": "classmate"
+      },
+      {
+        "hz": "朋友",
+        "py": "péngyou",
+        "en": "friend"
+      },
+      {
+        "hz": "爸爸",
+        "py": "bàba",
+        "en": "father"
+      },
+      {
+        "hz": "妈妈",
+        "py": "māma",
+        "en": "mother"
+      },
+      {
+        "hz": "哥哥",
+        "py": "gēge",
+        "en": "elder brother"
+      },
+      {
+        "hz": "姐姐",
+        "py": "jiějie",
+        "en": "elder sister"
+      },
+      {
+        "hz": "弟弟",
+        "py": "dìdi",
+        "en": "younger brother"
+      },
+      {
+        "hz": "妹妹",
+        "py": "mèimei",
+        "en": "younger sister"
+      },
+      {
+        "hz": "爷爷",
+        "py": "yéye",
+        "en": "grandfather (father's father)"
+      },
+      {
+        "hz": "奶奶",
+        "py": "nǎinai",
+        "en": "grandmother (father's mother)"
+      },
+      {
+        "hz": "外公",
+        "py": "wàigōng",
+        "en": "grandfather (mother's father)"
+      },
+      {
+        "hz": "外婆",
+        "py": "wàipó",
+        "en": "grandmother (mother's mother)"
+      },
+      {
+        "hz": "兄弟姐妹",
+        "py": "xiōngdì jiěmèi",
+        "en": "siblings"
+      },
+      {
+        "hz": "排行",
+        "py": "páiháng",
+        "en": "order of birth among siblings"
+      },
+      {
+        "hz": "第",
+        "py": "dì",
+        "en": "(prefix for ordinal numbers)"
+      }
+    ]
+  },
+  {
+    "id": "occupation",
+    "title": "职业",
+    "titleEn": "Occupations",
+    "words": [
+      {
+        "hz": "老师",
+        "py": "lǎoshī",
+        "en": "teacher"
+      },
+      {
+        "hz": "学生",
+        "py": "xuésheng",
+        "en": "student"
+      },
+      {
+        "hz": "留学生",
+        "py": "liúxuéshēng",
+        "en": "foreign student"
+      },
+      {
+        "hz": "大夫",
+        "py": "dàifu",
+        "en": "doctor"
+      },
+      {
+        "hz": "医生",
+        "py": "yīshēng",
+        "en": "doctor"
+      },
+      {
+        "hz": "护士",
+        "py": "hùshi",
+        "en": "nurse"
+      },
+      {
+        "hz": "工程师",
+        "py": "gōngchéngshī",
+        "en": "engineer"
+      },
+      {
+        "hz": "厨师",
+        "py": "chúshī",
+        "en": "chef; cook"
+      },
+      {
+        "hz": "警察",
+        "py": "jǐngchá",
+        "en": "police officer"
+      },
+      {
+        "hz": "公务员",
+        "py": "gōngwùyuán",
+        "en": "civil servant"
+      },
+      {
+        "hz": "商人",
+        "py": "shāngrén",
+        "en": "businessman"
+      },
+      {
+        "hz": "家庭主妇",
+        "py": "jiātíng zhǔfù",
+        "en": "housewife"
+      },
+      {
+        "hz": "售货员",
+        "py": "shòuhuòyuán",
+        "en": "shop assistant"
+      },
+      {
+        "hz": "服务员",
+        "py": "fúwùyuán",
+        "en": "waiter; attendant"
+      },
+      {
+        "hz": "职员",
+        "py": "zhíyuán",
+        "en": "office staff"
+      },
+      {
+        "hz": "退休",
+        "py": "tuìxiū",
+        "en": "to retire; retired"
+      }
+    ]
+  },
+  {
+    "id": "place",
+    "title": "地方",
+    "titleEn": "Places",
+    "words": [
+      {
+        "hz": "学校",
+        "py": "xuéxiào",
+        "en": "school"
+      },
+      {
+        "hz": "大学",
+        "py": "dàxué",
+        "en": "university"
+      },
+      {
+        "hz": "商店",
+        "py": "shāngdiàn",
+        "en": "shop"
+      },
+      {
+        "hz": "超市",
+        "py": "chāoshì",
+        "en": "supermarket"
+      },
+      {
+        "hz": "医院",
+        "py": "yīyuàn",
+        "en": "hospital"
+      },
+      {
+        "hz": "警察局",
+        "py": "jǐngchájú",
+        "en": "police station"
+      },
+      {
+        "hz": "公司",
+        "py": "gōngsī",
+        "en": "company"
+      },
+      {
+        "hz": "酒店",
+        "py": "jiǔdiàn",
+        "en": "hotel"
+      },
+      {
+        "hz": "宾馆",
+        "py": "bīnguǎn",
+        "en": "hotel; guesthouse"
+      },
+      {
+        "hz": "饭馆",
+        "py": "fànguǎn",
+        "en": "restaurant"
+      },
+      {
+        "hz": "餐馆",
+        "py": "cānguǎn",
+        "en": "restaurant"
+      },
+      {
+        "hz": "宿舍",
+        "py": "sùshè",
+        "en": "hostel; dormitory"
+      }
+    ]
+  }
+]

@@ -1,0 +1,268 @@
+{
+  "id": "l1",
+  "num": 1,
+  "title": "你好",
+  "titlePy": "Nǐ hǎo",
+  "titleEn": "Hello",
+  "goals": [
+    "Say hello: 你好、您好、你们好",
+    "Say goodbye: 再见、明天见",
+    "Numbers 0–10"
+  ],
+  "words": [
+    {
+      "hz": "你",
+      "py": "nǐ",
+      "en": "you (one person)"
+    },
+    {
+      "hz": "你们",
+      "py": "nǐmen",
+      "en": "you (plural)"
+    },
+    {
+      "hz": "您",
+      "py": "nín",
+      "en": "you (respectful form)"
+    },
+    {
+      "hz": "老师",
+      "py": "lǎoshī",
+      "en": "teacher"
+    },
+    {
+      "hz": "明天",
+      "py": "míngtiān",
+      "en": "tomorrow"
+    },
+    {
+      "hz": "同学",
+      "py": "tóngxué",
+      "en": "classmate"
+    },
+    {
+      "hz": "好",
+      "py": "hǎo",
+      "en": "good"
+    },
+    {
+      "hz": "再见",
+      "py": "zàijiàn",
+      "en": "goodbye"
+    },
+    {
+      "hz": "见",
+      "py": "jiàn",
+      "en": "to see"
+    },
+    {
+      "hz": "马克",
+      "py": "Mǎkè",
+      "en": "Mark"
+    },
+    {
+      "hz": "卡伦",
+      "py": "Kǎlún",
+      "en": "Karen"
+    },
+    {
+      "hz": "王",
+      "py": "Wáng",
+      "en": "Wang, a Chinese surname"
+    },
+    {
+      "hz": "安德鲁",
+      "py": "Āndélǔ",
+      "en": "Andrew"
+    }
+  ],
+  "supplementary": [
+    {
+      "hz": "早上好",
+      "py": "zǎoshang hǎo",
+      "en": "good morning"
+    },
+    {
+      "hz": "下午好",
+      "py": "xiàwǔ hǎo",
+      "en": "good afternoon"
+    },
+    {
+      "hz": "晚上好",
+      "py": "wǎnshang hǎo",
+      "en": "good evening"
+    },
+    {
+      "hz": "晚安",
+      "py": "wǎn'ān",
+      "en": "good night"
+    },
+    {
+      "hz": "同学",
+      "py": "tóngxué",
+      "en": "classmate"
+    },
+    {
+      "hz": "朋友",
+      "py": "péngyou",
+      "en": "friend"
+    },
+    {
+      "hz": "学生",
+      "py": "xuésheng",
+      "en": "student"
+    },
+    {
+      "hz": "男",
+      "py": "nán",
+      "en": "male"
+    },
+    {
+      "hz": "女",
+      "py": "nǚ",
+      "en": "female"
+    },
+    {
+      "hz": "先生",
+      "py": "xiānsheng",
+      "en": "Mr.; sir"
+    },
+    {
+      "hz": "小姐",
+      "py": "xiǎojie",
+      "en": "Miss (not married)"
+    },
+    {
+      "hz": "女士",
+      "py": "nǚshì",
+      "en": "madam; Ms."
+    },
+    {
+      "hz": "太太",
+      "py": "tàitai",
+      "en": "Mrs.; wife"
+    }
+  ],
+  "pinyinSentences": [
+    {
+      "hz": "你们好！",
+      "py": "Nǐmen hǎo!"
+    },
+    {
+      "hz": "明天见！",
+      "py": "Míngtiān jiàn!"
+    },
+    {
+      "hz": "王老师，再见！",
+      "py": "Wáng lǎoshī, zàijiàn!"
+    }
+  ],
+  "strokeChars": [
+    "你",
+    "好",
+    "再",
+    "天",
+    "老",
+    "明"
+  ],
+  "fillChar": [],
+  "pinyinOrder": [],
+  "rearrange": [],
+  "chooseWord": null,
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "您好！"
+        },
+        {
+          "sp": "B",
+          "text": "_！"
+        }
+      ],
+      "answers": [
+        "您好",
+        "你好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "王老师，_！"
+        },
+        {
+          "sp": "B",
+          "text": "你好，安德鲁！"
+        }
+      ],
+      "answers": [
+        "您好",
+        "你好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "明天见！"
+        },
+        {
+          "sp": "B",
+          "text": "_！"
+        }
+      ],
+      "answers": [
+        "明天见",
+        "再见"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "同学们，_！"
+        },
+        {
+          "sp": "B",
+          "text": "老师好！"
+        }
+      ],
+      "answers": [
+        "你们好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A & B",
+          "text": "你好！"
+        },
+        {
+          "sp": "C",
+          "text": "_！"
+        }
+      ],
+      "answers": [
+        "你们好"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_！"
+        },
+        {
+          "sp": "B",
+          "text": "再见！"
+        }
+      ],
+      "answers": [
+        "再见",
+        "明天见"
+      ]
+    }
+  ]
+}

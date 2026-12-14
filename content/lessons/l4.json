@@ -1,0 +1,642 @@
+{
+  "id": "l4",
+  "num": 4,
+  "title": "你是哪国人",
+  "titlePy": "Nǐ shì nǎ guó rén",
+  "titleEn": "Where are you from?",
+  "goals": [
+    "Ask nationality: 你是哪国人？",
+    "Ask who: 她是谁？",
+    "Yes/no questions with 吗"
+  ],
+  "words": [
+    {
+      "hz": "国",
+      "py": "guó",
+      "en": "country"
+    },
+    {
+      "hz": "人",
+      "py": "rén",
+      "en": "people"
+    },
+    {
+      "hz": "同学",
+      "py": "tóngxué",
+      "en": "classmate"
+    },
+    {
+      "hz": "英语",
+      "py": "Yīngyǔ",
+      "en": "English"
+    },
+    {
+      "hz": "汉语",
+      "py": "Hànyǔ",
+      "en": "Chinese language"
+    },
+    {
+      "hz": "请",
+      "py": "qǐng",
+      "en": "please"
+    },
+    {
+      "hz": "问",
+      "py": "wèn",
+      "en": "to ask"
+    },
+    {
+      "hz": "是",
+      "py": "shì",
+      "en": "verb to be"
+    },
+    {
+      "hz": "学习",
+      "py": "xuéxí",
+      "en": "to study"
+    },
+    {
+      "hz": "对",
+      "py": "duì",
+      "en": "correct"
+    },
+    {
+      "hz": "哪",
+      "py": "nǎ",
+      "en": "which"
+    },
+    {
+      "hz": "谁",
+      "py": "shuí",
+      "en": "who"
+    },
+    {
+      "hz": "中国",
+      "py": "Zhōngguó",
+      "en": "China"
+    },
+    {
+      "hz": "美国",
+      "py": "Měiguó",
+      "en": "United States"
+    },
+    {
+      "hz": "英国",
+      "py": "Yīngguó",
+      "en": "United Kingdom"
+    },
+    {
+      "hz": "韩国",
+      "py": "Hánguó",
+      "en": "Korea"
+    },
+    {
+      "hz": "日本",
+      "py": "Rìběn",
+      "en": "Japan"
+    },
+    {
+      "hz": "北京",
+      "py": "Běijīng",
+      "en": "Beijing, capital city of China"
+    },
+    {
+      "hz": "上海",
+      "py": "Shànghǎi",
+      "en": "Shanghai, a city in China"
+    },
+    {
+      "hz": "天津",
+      "py": "Tiānjīn",
+      "en": "Tianjin, a city in China"
+    },
+    {
+      "hz": "重庆",
+      "py": "Chóngqìng",
+      "en": "Chongqing, a city in China"
+    },
+    {
+      "hz": "西安",
+      "py": "Xī'ān",
+      "en": "Xi'an, a city in China"
+    },
+    {
+      "hz": "香港",
+      "py": "Xiānggǎng",
+      "en": "Hong Kong, a city in China"
+    },
+    {
+      "hz": "张华",
+      "py": "Zhāng Huá",
+      "en": "Zhang Hua, a Chinese name"
+    }
+  ],
+  "supplementary": [
+    {
+      "hz": "马来语",
+      "py": "Mǎláiyǔ",
+      "en": "Malay language"
+    },
+    {
+      "hz": "华语",
+      "py": "Huáyǔ",
+      "en": "Chinese (Mandarin)"
+    },
+    {
+      "hz": "淡米尔语",
+      "py": "Dànmǐ'ěryǔ",
+      "en": "Tamil language"
+    },
+    {
+      "hz": "阿拉伯语",
+      "py": "Ālābóyǔ",
+      "en": "Arabic language"
+    },
+    {
+      "hz": "德语",
+      "py": "Déyǔ",
+      "en": "German language"
+    },
+    {
+      "hz": "法语",
+      "py": "Fǎyǔ",
+      "en": "French language"
+    },
+    {
+      "hz": "韩语",
+      "py": "Hányǔ",
+      "en": "Korean language"
+    },
+    {
+      "hz": "日语",
+      "py": "Rìyǔ",
+      "en": "Japanese language"
+    },
+    {
+      "hz": "泰语",
+      "py": "Tàiyǔ",
+      "en": "Thai language"
+    },
+    {
+      "hz": "土耳其语",
+      "py": "Tǔ'ěrqíyǔ",
+      "en": "Turkish language"
+    },
+    {
+      "hz": "西班牙语",
+      "py": "Xībānyáyǔ",
+      "en": "Spanish language"
+    },
+    {
+      "hz": "汉字",
+      "py": "Hànzì",
+      "en": "Chinese characters"
+    },
+    {
+      "hz": "难",
+      "py": "nán",
+      "en": "difficult"
+    }
+  ],
+  "pinyinSentences": [
+    {
+      "hz": "你是北京人吗？",
+      "py": "Nǐ shì Běijīng rén ma?"
+    },
+    {
+      "hz": "请问，您是哪国人？",
+      "py": "Qǐng wèn, nín shì nǎ guó rén?"
+    },
+    {
+      "hz": "我们都是上海人。",
+      "py": "Wǒmen dōu shì Shànghǎi rén."
+    }
+  ],
+  "strokeChars": [
+    "同",
+    "国",
+    "谁",
+    "英",
+    "习",
+    "语"
+  ],
+  "fillChar": [
+    {
+      "before": "什",
+      "after": "",
+      "py": "me",
+      "options": [
+        "幺",
+        "么"
+      ],
+      "answer": "么"
+    },
+    {
+      "before": "中国",
+      "after": "",
+      "py": "rén",
+      "options": [
+        "入",
+        "人"
+      ],
+      "answer": "人"
+    },
+    {
+      "before": "",
+      "after": "识",
+      "py": "rèn",
+      "options": [
+        "认",
+        "人"
+      ],
+      "answer": "认"
+    },
+    {
+      "before": "王老",
+      "after": "",
+      "py": "shī",
+      "options": [
+        "帅",
+        "师"
+      ],
+      "answer": "师"
+    },
+    {
+      "before": "",
+      "after": "国人",
+      "py": "nǎ",
+      "options": [
+        "哪",
+        "那"
+      ],
+      "answer": "哪"
+    },
+    {
+      "before": "",
+      "after": "习",
+      "py": "xué",
+      "options": [
+        "字",
+        "学"
+      ],
+      "answer": "学"
+    }
+  ],
+  "pinyinOrder": [
+    {
+      "py": "Wǒmen dōu bú shì Běijīng rén.",
+      "chars": "是人我们北京不都",
+      "end": "。",
+      "answers": [
+        "我们都不是北京人"
+      ]
+    },
+    {
+      "py": "Kǎlún shì wǒ tóngxué.",
+      "chars": "我卡伦同学是",
+      "end": "。",
+      "answers": [
+        "卡伦是我同学"
+      ]
+    },
+    {
+      "py": "Wǒ yě bú rènshi Mǎkè.",
+      "chars": "不我马克也认识",
+      "end": "。",
+      "answers": [
+        "我也不认识马克"
+      ]
+    },
+    {
+      "py": "Tāmen dōu xuéxí Yīngyǔ.",
+      "chars": "学习他们英语都",
+      "end": "。",
+      "answers": [
+        "他们都学习英语"
+      ]
+    },
+    {
+      "py": "Nǐ xué Yīngyǔ ma?",
+      "chars": "英语你吗学",
+      "end": "？",
+      "answers": [
+        "你学英语吗"
+      ]
+    },
+    {
+      "py": "Nǐ tóngxué yě shì Běijīng rén ma?",
+      "chars": "人是你也北京吗同学",
+      "end": "？",
+      "answers": [
+        "你同学也是北京人吗"
+      ]
+    },
+    {
+      "py": "Zhāng Huá bù xué Hànyǔ, tā xuéxí Yīngyǔ.",
+      "chars": "她汉语张华学习学英语不",
+      "end": "。",
+      "answers": [
+        "张华不学汉语她学习英语"
+      ]
+    }
+  ],
+  "rearrange": [
+    {
+      "parts": [
+        "国",
+        "马克",
+        "人",
+        "哪",
+        "是"
+      ],
+      "end": "？",
+      "answers": [
+        "马克是哪国人"
+      ]
+    },
+    {
+      "parts": [
+        "都",
+        "人",
+        "我们",
+        "北京",
+        "是"
+      ],
+      "end": "。",
+      "answers": [
+        "我们都是北京人"
+      ]
+    },
+    {
+      "parts": [
+        "是",
+        "人",
+        "他",
+        "吗",
+        "美国"
+      ],
+      "end": "？",
+      "answers": [
+        "他是美国人吗"
+      ]
+    },
+    {
+      "parts": [
+        "不",
+        "上海",
+        "我",
+        "人",
+        "同学",
+        "是"
+      ],
+      "end": "。",
+      "answers": [
+        "我同学不是上海人"
+      ]
+    },
+    {
+      "parts": [
+        "吗",
+        "学习",
+        "你们",
+        "英语",
+        "也"
+      ],
+      "end": "？",
+      "answers": [
+        "你们也学习英语吗"
+      ]
+    },
+    {
+      "parts": [
+        "北京",
+        "张华",
+        "人",
+        "中国",
+        "是"
+      ],
+      "end": "。",
+      "answers": [
+        "张华是中国北京人"
+      ]
+    },
+    {
+      "parts": [
+        "是",
+        "我",
+        "马克",
+        "同学",
+        "不"
+      ],
+      "end": "。",
+      "answers": [
+        "马克不是我同学"
+      ]
+    }
+  ],
+  "chooseWord": null,
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "请问，_？"
+        },
+        {
+          "sp": "B",
+          "text": "我是中国人。"
+        }
+      ],
+      "answers": [
+        "你是哪国人",
+        "您是哪国人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "对，卡伦也是美国人。"
+        }
+      ],
+      "answers": [
+        "卡伦也是美国人吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我们都学习英语。"
+        }
+      ],
+      "answers": [
+        "你们学习什么",
+        "你们学什么"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "丹尼斯是美国人，马克呢？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "马克是……人",
+        "马克也是美国人",
+        "他是……人",
+        "他也是美国人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "张老师是北京人吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "对，张老师是北京人",
+        "张老师是北京人",
+        "是，张老师是北京人",
+        "不是，张老师不是北京人",
+        "张老师不是北京人",
+        "她是北京人",
+        "他是北京人",
+        "她不是北京人",
+        "他不是北京人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "她是我们老师。"
+        }
+      ],
+      "answers": [
+        "她是谁"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "张华也学英语吗？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "对，张华也学英语",
+        "张华也学英语",
+        "不学，张华不学英语",
+        "张华不学英语",
+        "她也学英语",
+        "她不学英语"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "你是哪国人？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我是……人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我同学不是北京人，他是上海人。"
+        }
+      ],
+      "answers": [
+        "你同学是北京人吗"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "我学习英语，你呢？"
+        },
+        {
+          "sp": "B",
+          "text": "_。"
+        }
+      ],
+      "answers": [
+        "我学习汉语",
+        "我也学习英语",
+        "我学汉语",
+        "我也学英语",
+        "我学习……"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "我们老师是中国人。"
+        }
+      ],
+      "answers": [
+        "你们老师是哪国人"
+      ]
+    },
+    {
+      "lines": [
+        {
+          "sp": "A",
+          "text": "_？"
+        },
+        {
+          "sp": "B",
+          "text": "她是我同学，她叫惠美。"
+        }
+      ],
+      "answers": [
+        "她是谁"
+      ]
+    }
+  ]
+}
